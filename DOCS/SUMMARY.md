@@ -3,7 +3,7 @@
 
 ## Project Status
 **Current Phase:** First Playable (Tested)
-**Last Updated:** 2026-03-11 (Latest Gradle/Java Sync)
+**Last Updated:** 2026-03-18 (README overhaul, docs refresh)
 
 ## Key Milestones
 - [x] Documentation Setup
@@ -14,6 +14,7 @@
 - [ ] Sound Integration
 
 ## Quick Links
+- [README](../README.md) (user-facing)
 - [Architecture](ARCHITECTURE.md)
 - [Changelog](CHANGELOG.md)
 - [Roadmap](ROADMAP.md)

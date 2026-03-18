@@ -31,7 +31,8 @@
 - None
 
 ## Recent Context (last 5 actions)
-1. Git prep: Added .gitignore (Android/Kotlin), initialized repo, staged source/docs.
+1. README overhaul: Badges, feature tables, controls, tech stack, doc links.
+2. Git prep: Added .gitignore (Android/Kotlin), initialized repo, staged source/docs.
 2. HUD Overhaul: Glassmorphism, refined typography, and modern buttons.
 2. Build Stabilized: Fixed icon ambiguous imports and bridge local state variables.
 3. Discovery notification and persistence logic implemented.
